@@ -1,0 +1,26 @@
+{
+  "dataset_name": "Education and GDP Dataset",
+  "description": "This dataset contains primary education enrollment and GDP per capita over time.",
+  "columns": [
+    {
+      "name": "Year",
+      "data_type": "integer",
+      "description": "The year of observation"
+    },
+    {
+      "name": "Country",
+      "data_type": "string",
+      "description": "Name of the country"
+    },
+    {
+      "name": "Enrollment",
+      "data_type": "float",
+      "description": "Primary education enrollment (number of students)"
+    },
+    {
+      "name": "GDP_per_capita",
+      "data_type": "float",
+      "description": "GDP per capita in current US dollars"
+    }
+  ]
+}
